@@ -177,4 +177,4 @@ This repository serves as the official landing page for Aaargh. The software is 
 **Get the most recent version of Aaargh today!**
 
 ---
-**Last updated:** 2026-12-07 23:33:55 UTC
+**Last updated:** 2026-12-08 09:44:49 UTC
